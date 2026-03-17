@@ -3,7 +3,12 @@
     "allow": [
       "Bash(git config:*)",
       "Bash(git checkout:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git init:*)",
+      "Bash(git branch:*)",
+      "Bash(gh repo:*)",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(git commit:*)"
     ]
   }
 }
