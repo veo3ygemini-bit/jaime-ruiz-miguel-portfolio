@@ -8,7 +8,12 @@
       "Bash(git branch:*)",
       "Bash(gh repo:*)",
       "Bash(echo \"Exit code: $?\")",
-      "Bash(git commit:*)"
+      "Bash(git commit:*)",
+      "Bash(git remote:*)",
+      "Bash(git push:*)",
+      "Bash(gh pages:*)",
+      "Bash(gh api:*)",
+      "Bash(echo \"Exit: $?\")"
     ]
   }
 }
